@@ -60,7 +60,7 @@ continuamente meus conhecimentos técnicos e profissionais.
 
 | Projeto | Descrição |
 | --- | --- |
-| VendorHub | Plataforma de gestão de fornecedores e compras corporativas. |
+| VendedorHub | Plataforma de gestão de fornecedores e compras corporativas. |
 | Cidade Ativa | API REST para registro e acompanhamento de denúncias urbanas, utilizando Java e Spring Boot. |
 | SISIPHUSBIBLIO | Sistema de gerenciamento bibliotecário desenvolvido em C. |
 | Entre Papéis & Portais | Jogo narrativo em pixel art desenvolvido com Phaser e TypeScript. |
